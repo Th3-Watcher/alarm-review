@@ -1,4 +1,4 @@
-"""Entry: one comedy line, make.fun competition entry."""
+"""Entry: one comedy line."""
 import os
 from pathlib import Path
 LINE = """One star. Woke me up. Would not recommend to anyone who enjoys sleep, peace, or pressing snooze nine times in a row."""
